@@ -1,0 +1,13 @@
+{
+    "watch": [
+        "backend",
+        "examples"
+    ],
+    "ignore": [
+        "artifacts/**",
+        "*.log",
+        "node_modules/**"
+    ],
+    "ext": "js,json",
+    "delay": "1000"
+}
