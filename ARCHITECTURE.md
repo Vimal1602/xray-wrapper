@@ -294,6 +294,20 @@ Creates a decision + full trace.
 ```
 
 ---
+Runs (pipeline boundary)
+
+POST /api/runs – Starts a traceable execution context for a multi-step decision flow.
+
+GET /api/runs/:id – Retrieves the full execution context to debug where a decision failed.
+
+GET /api/runs – Lists past runs for comparison and failure analysis.
+
+POST /api/runs/:id/steps – Records inputs, candidates, filters, outputs, and signals for a decision step.
+
+GET /api/steps/:id – Inspects a single step to understand what data was available and what was eliminated.
+
+GET /api/steps – Queries steps across runs to find recurring failure patterns.
+
 
 ### GET `/api/decisions/:id`
 
